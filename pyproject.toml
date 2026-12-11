@@ -5,6 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "osm-import-landuse-veneto"
 version = "0.1.0"
+license = "MIT"
 description = "Utilities for downloading Veneto shapefiles and converting them to OSM."
 readme = "README.md"
 requires-python = ">=3.10"

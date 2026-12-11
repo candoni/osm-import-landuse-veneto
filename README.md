@@ -183,3 +183,14 @@ Il workflow `.github/workflows/deploy-frontend-gh-pages.yml` esegue:
 1. `npm ci` in `frontend/`
 2. `npm run build` in `frontend/`
 3. publish della cartella `frontend/build/` su GitHub Pages
+
+## Licenza
+
+Il codice sorgente di questo progetto è distribuito con licenza MIT. Per maggiori dettagli, consultare il file [LICENSE](LICENSE).
+
+I dati geografici e i dataset derivati rimangono soggetti alle rispettive licenze:
+
+- Dati della Regione Veneto: [IODL 2.0](https://www.dati.gov.it/iodl/2.0).
+- Dati OpenStreetMap: [ODbL 1.0](https://www.openstreetmap.org/copyright).
+
+La licenza MIT si applica esclusivamente al codice sorgente del progetto, non ai dati geografici inclusi nel repository o generati dalle procedure di elaborazione.
